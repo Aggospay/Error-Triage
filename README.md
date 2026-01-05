@@ -1,0 +1,2 @@
+# Error-Triage
+Error.sol
